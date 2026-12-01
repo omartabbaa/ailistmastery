@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI List Mastery — SavvyAI Widget Test</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: linear-gradient(120deg, #edf9ff 0%, #f8fafc 55%, #e6f5ff 100%);
+      color: #0f172a;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    header {
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid #e2e8f0;
+      padding: 16px 32px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .brand {
+      font-weight: 800;
+      font-size: 1.2rem;
+      color: #0f1d4e;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .badge {
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: #dbeafe;
+      color: #1d4ed8;
+    }
+    main {
+      max-width: 860px;
+      margin: 56px auto;
+      padding: 0 24px;
+      flex: 1;
+    }
+    .hero-card {
+      background: #ffffff;
+      border: 1px solid #dbe3ef;
+      border-radius: 18px;
+      padding: 38px;
+      box-shadow: 0 18px 40px rgba(15, 23, 42, 0.06);
+    }
+    h1 {
+      font-size: 2.1rem;
+      font-weight: 800;
+      color: #111c3e;
+      letter-spacing: -0.03em;
+      margin-bottom: 12px;
+    }
+    h1 span { color: #0ea5e9; }
+    p.lead {
+      font-size: 1.02rem;
+      color: #475569;
+      line-height: 1.65;
+      margin-bottom: 24px;
+    }
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 14px;
+      margin-top: 20px;
+    }
+    .meta-item {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 14px 16px;
+    }
+    .meta-item small {
+      display: block;
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #64748b;
+      margin-bottom: 4px;
+    }
+    .meta-item code {
+      font-family: Consolas, monospace;
+      font-size: 0.85rem;
+      color: #1e40af;
+      word-break: break-all;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      AI List Mastery
+      <span class="badge">Business ID: 61</span>
+    </div>
+    <span class="badge">SavvyAI Live Widget</span>
+  </header>
+
+  <main>
+    <section class="hero-card">
+      <h1>Welcome to <span>AI List Mastery</span></h1>
+      <p class="lead">
+        This one-page application embeds the production SavvyAI widget for Business #61. Click the chat launcher in the bottom-right corner to test the assistant.
+      </p>
+
+      <div class="meta-grid">
+        <div class="meta-item">
+          <small>Business ID</small>
+          <code>61</code>
+        </div>
+        <div class="meta-item">
+          <small>Flow</small>
+          <code>singular</code>
+        </div>
+        <div class="meta-item">
+          <small>Site Key</small>
+          <code>KfVRMGqtDxhkVH04XUkfB8n2CKAM8rEW</code>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="https://widgetfrontend-production.up.railway.app/dynamic-iframe-widget.js"
+          data-dynamic-widget
+          data-site-key="KfVRMGqtDxhkVH04XUkfB8n2CKAM8rEW"
+          data-business-id="61"
+          data-position="bottom-right"
+          data-flow="singular"></script>
+</body>
+</html>
